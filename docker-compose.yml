@@ -1,0 +1,20 @@
+# Placeholder docker-compose to run all services together for local demo.
+# TODO: fill in build contexts once each service has real dependencies (DBs, etc.)
+version: "3.8"
+services:
+  identity-service:
+    build: ./services/identity-service
+    ports:
+      - "4001:4001"
+  master-data-service:
+    build: ./services/master-data-service
+    ports:
+      - "4002:4002"
+  notification-service:
+    build: ./services/notification-service
+    ports:
+      - "4003:4003"
+  audit-service:
+    build: ./services/audit-service
+    ports:
+      - "4004:4004"

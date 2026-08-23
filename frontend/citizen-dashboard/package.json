@@ -1,0 +1,13 @@
+{
+  "name": "citizen-dashboard",
+  "version": "0.1.0",
+  "description": "Unified citizen dashboard - one login, one status view across mock portals",
+  "private": true,
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "scripts": {
+    "start": "echo 'TODO: wire up with create-react-app or vite once we pick a bundler'"
+  }
+}

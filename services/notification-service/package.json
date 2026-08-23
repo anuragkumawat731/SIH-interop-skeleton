@@ -1,0 +1,12 @@
+{
+  "name": "notification-service",
+  "version": "0.1.0",
+  "description": "Simple event bus - notifies subscribed mock portals when citizen data changes",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
